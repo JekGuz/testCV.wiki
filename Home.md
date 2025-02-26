@@ -7,4 +7,4 @@
 - [Turvalisus](https://github.com/JekGuz/testCV/wiki/_new)
 
 ## Õiguse Alused
-- [Turvalisus](https://github.com/JekGuz/testCV/wiki/_new)
+- [Õiguse_Alused](https://github.com/JekGuz/testCV/wiki/Oiguse_Alused)
