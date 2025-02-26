@@ -6,5 +6,5 @@
 - [Statistika](https://github.com/JekGuz/testCV/wiki/_new)
 - [Turvalisus](https://github.com/JekGuz/testCV/wiki/_new)
 
-##Õiguse Alused
+## Õiguse Alused
 - [Turvalisus](https://github.com/JekGuz/testCV/wiki/_new)
